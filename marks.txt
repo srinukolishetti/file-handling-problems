@@ -1,0 +1,4 @@
+101,Arjun,Math,85
+101,Arjun,Science,92
+102,Sneha,English,78
+102,Sneha,Math,88
